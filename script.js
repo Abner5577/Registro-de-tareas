@@ -1,7 +1,7 @@
 // script.js (VERSIÓN FINAL Y LIMPIA)
 
 // ** IMPORTANTE: Reemplaza esta URL con la URL de tu Google Apps Script Web App **
-const GOOGLE_APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbyQtE6xM1k1Tj837Xn_p9bVa48tKTH3wlmWlAeWvImqoIc_XYpJX29dLxisagxyMKDPxg/exec'; 
+const GOOGLE_APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbyD9RhT5jTlERgGpZrdtibX0RHrx02ehE_-dL0ypDbWPm8PiVlWswQfbMRaLvvQGmbatQ/exec'; 
 
 // ------------------------------------------------------------------
 // DECLARACIÓN GLOBAL DE VARIABLES Y FUNCIONES AUXILIARES 
