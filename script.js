@@ -40,10 +40,8 @@ const getFormattedDateForComparison = (dateValue) => {
 
 // ** FUNCIÓN PRINCIPAL DE GENERACIÓN DE PDF (LLAMADA AL SERVIDOR) **
 const handleGenerateAllForms = async () => {
-   const tasksToGenerate = allTasks.filter(task => task.estado === 'Realizada'); 
-    
-    if (tasksToGenerate.length === 0) {
-        alert("No hay tareas realizadas (Realizada) para generar el PDF consolidado. 📋"); 
+  if (allTasks.length === 0) {
+        alert("No hay tareas registradas para generar el PDF consolidado. 📋"); 
         return;
     }
 
