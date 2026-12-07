@@ -140,13 +140,13 @@ document.addEventListener('DOMContentLoaded', () => {
                 return;
             }
 
-            const formData = new FormData();
-            formData.append('action', 'saveTask'); 
-            formData.append('fechaAsignacion', fechaAsignacion.value);
-            formData.append('tituloActividad', tituloActividad.value);
-            formData.append('descripcion', descripcion.value);
-            formData.append('departamento', departamento.value);
-            formData.append('usuarioSoporte', usuarioSoporte.value);
+            const formData = new URLSearchParams();
+formData.append('action', 'saveTask'); 
+formData.append('fechaAsignacion', fechaAsignacion.value);
+formData.append('tituloActividad', tituloActividad.value);
+formData.append('descripcion', descripcion.value);
+formData.append('departamento', departamento.value);
+formData.append('usuarioSoporte', usuarioSoporte.value);
 
             try {
                 alert('Guardando tarea ⌛... Por favor, espera.');
