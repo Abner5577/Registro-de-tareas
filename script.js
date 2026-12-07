@@ -390,11 +390,10 @@ formData.append('usuarioSoporte', usuarioSoporte.value);
             button.disabled = true;
             button.textContent = 'Actualizando...';
 
-            const formData = new FormData();
-            formData.append('action', 'updateTaskStatus'); 
-            // rowIndex ya está garantizado por el parche en fetchAndDisplayTasks
-            formData.append('rowIndex', rowIndex);
-            formData.append('newStatus', 'Realizada');
+           const formData = new URLSearchParams();
+formData.append('action', 'updateTaskStatus'); 
+formData.append('rowIndex', rowIndex);
+formData.append('newStatus', 'Realizada');
 
             try {
                 const response = await fetch(GOOGLE_APPS_SCRIPT_URL, {
